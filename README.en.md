@@ -1,4 +1,5 @@
 [🇧🇷 Português](README.md) | 🇺🇸 **English**
+
 # VoxelCraft
 
 > Prototype in development
@@ -7,15 +8,13 @@ A 3D voxel sandbox game that runs straight in the browser, built with Three.js.
 
 Just to be upfront from the start: this is a prototype I'm building through *vibe coding*. I don't hand-code JavaScript or Three.js myself — I come up with the mechanics, decide what goes in, test everything in the browser, and iterate alongside AI agents that write the code.
 
-<!-- Replace screenshot.png in the repo root with your own screenshot of the game -->
-![VoxelCraft Screenshot](screenshot.png)
+<img width="1920" height="997" alt="VoxelCraft1" src="https://github.com/user-attachments/assets/6e81e963-76c2-4d77-95f4-fb890742aff8" />
 
 ## Play online
 
 You can play it right in your browser via GitHub Pages:
 
-- `https://YOUR-USERNAME.github.io/REPO-NAME/` (`index.html` automatically redirects to `vcraft.html`)
-- or directly at `https://YOUR-USERNAME.github.io/REPO-NAME/vcraft.html`
+- https://lszxpro.github.io/VoxelCraft-public/index.html
 
 You just need an internet connection when loading it, since Three.js (`r128`) is loaded from a CDN.
 
@@ -63,15 +62,15 @@ You just need an internet connection when loading it, since Three.js (`r128`) is
 
 1. Download the ZIP or clone the repo:
    ```bash
-   git clone https://github.com/YOUR-USERNAME/REPO-NAME.git
-   cd REPO-NAME
+   git clone https://github.com/lszxpro/VoxelCraft-public.git
+   cd VoxelCraft-public
    ```
-2. Open `vcraft.html` (or `index.html`) in your browser.
+2. Open `index.html` in your browser.
 3. If your browser complains about opening it directly via `file://`, spin up a quick local server:
    ```bash
    python -m http.server 8000
    ```
-   Then open `http://localhost:8000/vcraft.html`.
+   Then open `http://localhost:8000/index.html`.
 
 ## How it was made
 
