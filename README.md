@@ -7,8 +7,8 @@ Um jogo sandbox 3D de blocos que roda direto no navegador, feito com Three.js.
 
 Já deixando claro desde o começo: isso aqui é um protótipo que estou tocando no estilo *vibe coding*. Eu não programo manualmente em JavaScript/Three.js — eu penso nas mecânicas, organizo o que entra no jogo, testo tudo no navegador e vou refinando junto com agentes de IA que escrevem o código.
 
-<!-- Troque o screenshot.png na raiz do repo por uma print sua do jogo -->
-!<img width="1920" height="997" alt="VoxelCraft1" src="https://github.com/user-attachments/assets/6e81e963-76c2-4d77-95f4-fb890742aff8" />
+
+<img width="1920" height="997" alt="VoxelCraft1" src="https://github.com/user-attachments/assets/6e81e963-76c2-4d77-95f4-fb890742aff8" />
 
 
 ## Jogar online
