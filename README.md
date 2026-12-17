@@ -1,4 +1,4 @@
-
+🇧🇷 **Português** | [🇺🇸 English](README.en.md)
 # VoxelCraft
 
 > Protótipo em desenvolvimento
