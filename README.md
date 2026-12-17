@@ -15,7 +15,7 @@ Já deixando claro desde o começo: isso aqui é um protótipo que estou tocando
 
 Dá para jogar direto no navegador pelo GitHub Pages:
 
-- https://lszxpro.github.io/VoxelCraft-public/
+- https://lszxpro.github.io/VoxelCraft-public/index.html
 
 Só precisa de internet na hora de abrir porque o Three.js (`r128`) é carregado por CDN.
 
@@ -71,7 +71,7 @@ Só precisa de internet na hora de abrir porque o Three.js (`r128`) é carregado
    ```bash
    python -m http.server 8000
    ```
-   Depois é só abrir `http://localhost:8000/vcraft.html`.
+   Depois é só abrir `http://localhost:8000/index.html`.
 
 ## Como foi feito
 
